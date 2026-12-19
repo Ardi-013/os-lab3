@@ -1,0 +1,30 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+../include/proclaunch.h
+stdint.h
+-
+
+/home/diana/os-lab3/src/proclaunch.c
+proclaunch.h
+/home/diana/os-lab3/src/proclaunch.h
+stdlib.h
+-
+string.h
+-
+windows.h
+-
+errno.h
+-
+fcntl.h
+-
+sys/wait.h
+-
+unistd.h
+-
+

@@ -1,0 +1,1 @@
+/usr/bin/c++  -g   CMakeFiles/lab3.dir/src/main.cpp.o CMakeFiles/lab3.dir/src/platform.cpp.o CMakeFiles/lab3.dir/src/shared.cpp.o  -o lab3  libproclaunch.a /usr/lib/x86_64-linux-gnu/librt.so -lpthread 
