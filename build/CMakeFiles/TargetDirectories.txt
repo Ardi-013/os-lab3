@@ -1,4 +1,0 @@
-/home/diana/os-lab3/build/CMakeFiles/rebuild_cache.dir
-/home/diana/os-lab3/build/CMakeFiles/edit_cache.dir
-/home/diana/os-lab3/build/CMakeFiles/lab3.dir
-/home/diana/os-lab3/build/CMakeFiles/proclaunch.dir
